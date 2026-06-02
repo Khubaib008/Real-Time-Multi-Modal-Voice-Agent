@@ -1,0 +1,18 @@
+# Render.com free deployment
+# Create a new Web Service, connect your repo, and Render uses this file.
+services:
+  - type: web
+    name: voice-assistant-backend
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false   # Set in Render dashboard
+      - key: DEEPGRAM_API_KEY
+        sync: false   # Set in Render dashboard
+      - key: LLM_MODEL
+        value: llama-3.3-70b-versatile
+      - key: WS_PORT
+        value: "8000"

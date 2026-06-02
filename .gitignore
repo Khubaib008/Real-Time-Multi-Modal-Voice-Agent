@@ -1,0 +1,54 @@
+# Environment (NEVER commit)
+.env
+.env.local
+.env.production
+.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node
+node_modules/
+dist-ssr/
+
+# Pytest / cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Replay sessions (user data)
+replay_sessions/
+
+# Misc
+*.wav
+.DS_Store
+
+.claude
