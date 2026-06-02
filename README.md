@@ -1,5 +1,7 @@
 # Voice Assistant Pipeline
 
+LIVE LINK: https://real-time-multi-modal-voice-agent.vercel.app/
+
 <div align="center">
 
 **A real-time, low-latency multimodal voice assistant built from scratch.**
