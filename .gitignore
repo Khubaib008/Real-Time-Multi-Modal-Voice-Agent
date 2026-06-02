@@ -2,7 +2,6 @@
 .env
 .env.local
 .env.production
-.env.example
 
 # Python
 __pycache__/
@@ -50,5 +49,3 @@ replay_sessions/
 # Misc
 *.wav
 .DS_Store
-
-.claude
